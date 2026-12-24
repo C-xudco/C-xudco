@@ -1,17 +1,17 @@
-![Xavier (Xduco) Chang — Applied AI, developer tools and Web3](assets/profile-hero.svg?v=xduco-2)
+![Xavier (Xduco) Chang — Applied AI, developer tools and Web3](xduco-orbit.svg)
 
 [LinkedIn ↗](https://www.linkedin.com/in/xavier-chang-25b5a8449/)　·　[Portfolio ↗](https://c-xudco.github.io/)　·　[Try PondClock ↗](https://c-xudco.github.io/pond-demo/)
+
+![Terminal — AI tools, computer science and Web3](xduco-shell.svg)
 
 **gm, I’m Xavier.** I build tools for the moment you open a new session and wonder where you left off. Sometimes that’s a half-finished proof. Sometimes it’s a coding agent that forgot why you made a decision.
 
 ## 01 / What I’m building
 
-| Project | What you can do |
-| --- | --- |
-| [**Codex Token Memory**](https://github.com/C-xudco/codex-token-memory) | Inspect token and cache usage locally. Pick which notes to carry into your next coding session. |
-| [**Course Study Guide**](https://github.com/C-xudco/course-study-guide) | Turn lecture notes into a sequence of practice problems. Check a worked solution, then try a variation. |
-| [**Modular Collaboration Guide**](https://github.com/C-xudco/modular-collaboration-guide) | Edit the context you share with an AI collaborator one module at a time. |
-| [**PondClock**](https://c-xudco.github.io/pond-demo/) | Keep a tiny fishing pond on your desktop. Wait for the float to dip. Your catch stays on your device. |
+<p align="center">
+<a href="https://github.com/C-xudco/codex-token-memory"><img width="49%" src="xduco-memory.svg" alt="Codex Token Memory"/></a><a href="https://github.com/C-xudco/course-study-guide"><img width="49%" src="xduco-guide.svg" alt="Course Study Guide"/></a><br/>
+<a href="https://github.com/C-xudco/modular-collaboration-guide"><img width="49%" src="xduco-modules.svg" alt="Modular Collaboration Guide"/></a><a href="https://c-xudco.github.io/pond-demo/"><img width="49%" src="xduco-pond.svg" alt="PondClock"/></a>
+</p>
 
 **Tools I reach for**　`Python`　`Java`　`React`　`Electron`　`Codex`
 
@@ -28,3 +28,5 @@ That’s what draws me to open source and Web3 communities. **How quickly can a 
 - **Engineering** · During a software internship, I worked on control panels, integrated APIs and tested releases.
 
 **CityU of HK** · MSc CS, Year 1　 /　 **Shandong University (SDU)** · BSc Applied Mathematics (AM)
+
+![Contribution snake — public GitHub activity snapshot](xduco-snake.svg)
