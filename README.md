@@ -1,4 +1,4 @@
-![Xavier (Xduco) Chang — Applied AI, developer tools and Web3](assets/profile-hero.svg)
+![Xavier (Xduco) Chang — Applied AI, developer tools and Web3](assets/profile-hero.svg?v=xduco-2)
 
 [LinkedIn ↗](https://www.linkedin.com/in/xavier-chang-25b5a8449/)　·　[Portfolio ↗](https://c-xudco.github.io/)　·　[Try PondClock ↗](https://c-xudco.github.io/pond-demo/)
 
@@ -27,4 +27,4 @@ That’s what draws me to open source and Web3 communities. **How quickly can a 
 - **Markets** · At CITIC Securities (Shandong), I practiced equity analysis and helped prepare market research and presentations.
 - **Engineering** · During a software internship, I worked on control panels, integrated APIs and tested releases.
 
-**CityU of HK** · MSc CS, Year 1　 /　 **SDU** · BSc Applied Mathematics (AM)
+**CityU of HK** · MSc CS, Year 1　 /　 **Shandong University (SDU)** · BSc Applied Mathematics (AM)
